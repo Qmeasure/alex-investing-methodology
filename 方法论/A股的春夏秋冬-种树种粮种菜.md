@@ -479,6 +479,7 @@ EV/EBITDA提供了一个观察企业整体估值的角度。EV是企业价值，
 - [[先选定自己的投资流派]] — 呼应：树粮菜从收益来源区分方法，避免买入与退出时临时更换投资理由。
 - [[成长从哪里来、能持续多久]] — 呼应：四类成长及公司十五问，把产业空间落实为可检验的企业增长路径。
 - [[如何判断市场所处阶段]] — 呼应：用估值、政策、情绪和价格行为判断季节，再连接建仓、收获与风险管理。
+- [[我的投资信条-只在好价格买入]] — 呼应：信条把“买得合适”放在第一位，只在冬末春初的好价格播种。
 
 [^episode]: [《面基》E169：A股的春夏秋冬：种树、种粮、种菜](https://www.xiaoyuzhoufm.com/episode/6a6ff6f5ab3a91c24a0ec11e)，2026年8月3日发布，录制于2026年7月中旬。公司研究十五问与节目资料清单相对应。
 [^index]: [Investor.gov：Index Funds](https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4)，关于指数基金的成本、市场风险、调整灵活性及跟踪误差。
